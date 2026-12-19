@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1d4ed8" stroke-opacity=".18" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="85%" cy="20%" r="60%">
+      <stop offset="0" stop-color="#1d4ed8" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#1d4ed8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" rx="18" fill="#0b1220"/>
+  <rect width="1280" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#glow)"/>
+  <rect x="0" y="0" width="10" height="320" fill="#1d4ed8"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="64" y="56" width="44" height="44" rx="10" fill="#1d4ed8"/>
+    <text x="77" y="88" font-size="26" font-weight="900" fill="#fff">D<tspan fill="#93c5fd">.</tspan></text>
+    <text x="124" y="85" font-size="16" font-weight="700" letter-spacing="3" fill="#93c5fd">INGENIERO DE SOFTWARE · COLOMBIA</text>
+    <text x="64" y="178" font-size="68" font-weight="900" letter-spacing="-2" fill="#ffffff">Diego Mojica</text>
+    <text x="64" y="226" font-size="24" fill="#cbd5e1">Sistemas y páginas web para negocios que <tspan fill="#60a5fa" font-weight="700">se usan todos los días.</tspan></text>
+    <g font-size="15" font-weight="700">
+      <rect x="64" y="252" width="98" height="32" rx="16" fill="#1e293b"/><text x="87" y="273" fill="#e2e8f0">Vue.js</text>
+      <rect x="172" y="252" width="104" height="32" rx="16" fill="#1e293b"/><text x="193" y="273" fill="#e2e8f0">Node.js</text>
+      <rect x="286" y="252" width="104" height="32" rx="16" fill="#1e293b"/><text x="306" y="273" fill="#e2e8f0">React</text>
+      <rect x="400" y="252" width="122" height="32" rx="16" fill="#1e293b"/><text x="421" y="273" fill="#e2e8f0">MongoDB</text>
+      <rect x="532" y="252" width="72" height="32" rx="16" fill="#1e293b"/><text x="555" y="273" fill="#e2e8f0">C#</text>
+      <rect x="614" y="252" width="96" height="32" rx="16" fill="#1e293b"/><text x="634" y="273" fill="#e2e8f0">COBOL</text>
+    </g>
+    <g transform="translate(900 92)">
+      <rect width="300" height="150" rx="16" fill="#ffffff" fill-opacity=".06" stroke="#60a5fa" stroke-opacity=".35"/>
+      <text x="24" y="52" font-size="44" font-weight="900" fill="#fff">+4 años</text>
+      <text x="24" y="80" font-size="15" fill="#94a3b8">en sistemas en producción</text>
+      <circle cx="30" cy="114" r="6" fill="#22c55e"/>
+      <text x="44" y="119" font-size="15" font-weight="700" fill="#e2e8f0">4 demos en vivo · Escalvia</text>
+    </g>
+  </g>
+</svg>
